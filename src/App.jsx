@@ -28,7 +28,6 @@ function Button({ label, className = "", onClick }) {
 export default function App() {
 
   const fullName = "AARON LAXAMANA";
-  const section = "IT3A";
   const subj = "C-PCIT9";
 
   const [displayValue, setDisplayValue] = useState(
@@ -59,7 +58,7 @@ export default function App() {
   return (
     <div className="container">
       <div className="calculator">
-        <h1 className="header">{`${fullName} - ${section}`}</h1>
+        <h1 className="header">AARON LAXAMANA - IT3A</h1>
         <Display value={displayValue} />
         <div className="buttons">
           <Button label="7" onClick={() => handleClick("7")} />
